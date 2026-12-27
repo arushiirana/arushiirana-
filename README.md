@@ -17,13 +17,6 @@ Currently, I'm strengthening my skills in data analytics and building hands-on p
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arushiirana&show_icons=true&theme=default" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arushiirana&layout=compact&theme=default" height="165"/>
-</p>
-
 ### 📊 Featured Projects
 
 **1. Online Shopping Behaviour & Conversion Analysis**
