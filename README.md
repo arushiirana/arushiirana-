@@ -8,10 +8,12 @@ Currently, I'm strengthening my skills in data analytics and building hands-on p
 
 ### 🛠️ Technical Skills
 
-- **SQL:** SQL Server, Joins, CTEs, Window Functions, Data Cleaning
-- **Excel:** Data Cleaning, Pivot Tables, Data Analysis
-- **Power BI:** Data Visualization, Dashboards
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+### 🛠️ Technical Skills
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,mysql,excel](https://skillicons.dev/icons?i=python,mysql,excel)" /> \</p>
+
+\<p align="left">   \<img src="[https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \</p>
+
 
 ### 📊 Featured Projects
 
