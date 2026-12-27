@@ -31,7 +31,7 @@ Currently, I'm strengthening my skills in data analytics and building hands-on p
 
 ### 📫 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/arushi-rana-96201a205/))
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/arushi-rana-96201a205/)
 - GitHub: [My GitHub Profile](https://github.com/arushiirana)
 
 ---
